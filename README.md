@@ -54,7 +54,7 @@ Firmware replacement for Growatt ShineWiFi-S (serial), ShineWiFi-X (USB) or cust
    * Press the AP button on the front (configured with `ENABLE_AP_BUTTON` in `Config.h`)
    * Reset the stick twice within 2-10 seconds.
 
-## Hardware compatability
+## Hardware compatibility
 
 * ShineWifi-S with a Growatt Inverter connected via serial (Modbus over RS232 with level shifter)
 * ShineWifi-X with a Growatt Inverter connected via USB (USB-Serial Chip from Exar)
